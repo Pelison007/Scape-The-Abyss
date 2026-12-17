@@ -1,38 +1,72 @@
-# 🎮 Scape The Abyss
 
-Meu primeiro jogo desenvolvido utilizando Unity e C#.
+<h1 align="center">🎮 Scape The Abyss</h1>
 
-## 🕹️ Sobre o projeto
+<p align="center">
+  Jogo 2D desenvolvido com Unity e C#.
+</p>
 
-Scape The Abyss é um jogo 2D desenvolvido utilizando a Unity.
+<p align="center">
+  <img src="https://img.shields.io/badge/Unity-222222?style=for-the-badge&logo=unity&logoColor=white" />
+  <img src="https://img.shields.io/badge/C%23-68217A?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/Status-Concluído-28a745?style=for-the-badge" />
+</p>
 
-O projeto foi desenvolvido como forma de aprendizado e prática de
-programação, desenvolvimento de jogos e criação de diferentes
-mecânicas e sistemas.
+## 📖 Sobre o projeto
 
-## 🛠️ Tecnologias
+Scape The Abyss é meu primeiro jogo 2D desenvolvido
+utilizando Unity e C#.
+
+O projeto foi criado com o objetivo de praticar
+programação, lógica e desenvolvimento de jogos,
+explorando diferentes mecânicas e sistemas de gameplay.
+
+## ⚙️ Funcionalidades
+
+- Movimentação do jogador.
+- Sistema de itens.
+- Sistema de fases.
+- Sistema de checkpoints.
+- Sistema de respawn.
+- Sistema de vidas.
+- Persistência de dados.
+- Progressão entre fases.
+
+## 🛠️ Tecnologias utilizadas
 
 - Unity
 - C#
-- Git/GitHub
+- Git
+- GitHub
 
-## ⚙️ Sistemas implementados
+## 📂 Estrutura do projeto
 
-- Sistema de movimentação do jogador
-- Sistema de itens
-- Sistema de fases
-- Sistema de checkpoints
-- Sistema de respawn
-- Sistema de vidas
-- Persistência de dados
-- Progressão entre fases
+| Pasta | Descrição |
+|---|---|
+| `Assets` | Recursos, cenas e scripts do jogo |
+| `Packages` | Dependências do projeto |
+| `ProjectSettings` | Configurações do Unity |
+| `ScapeTheAbiss` | Arquivos gerados pela compilação |
 
-## 📚 O que aprendi
+## 📚 Aprendizados
 
-Durante o desenvolvimento deste projeto, pratiquei conceitos de
-programação em C#, lógica de programação e desenvolvimento de
-mecânicas e sistemas utilizando a Unity.
+Durante o desenvolvimento deste projeto, pratiquei:
 
-## 🎮 Jogue
+- Lógica de programação.
+- Programação orientada a objetos.
+- Desenvolvimento de mecânicas de jogos.
+- Gerenciamento de estados e fases.
+- Persistência de dados.
+- Identificação e correção de erros.
+- Controle de versão com Git.
 
-[Scape The Abyss - Unity Play](https://play.unity.com/pt/games/21f0063d-c803-46fd-b00c-a4b9bd93aee8/scape-the-abyss)
+## 🎮 Jogue agora
+
+O jogo está disponível gratuitamente no Unity Play.
+
+[▶ Jogar Scape The Abyss](https://play.unity.com/pt/games/21f0063d-c803-46fd-b00c-a4b9bd93aee8/scape-the-abyss)
+
+## 👨‍💻 Autor
+
+Desenvolvido por **João Pelison**.
+
+[Perfil no GitHub](https://github.com/Pelison007)
